@@ -6,6 +6,6 @@
     "build": "mkdir -p build && node index.js"
   },
   "dependencies": {
-    "is-number": "7.0.0"
+    "is-number": "6.0.0"
   }
 }
