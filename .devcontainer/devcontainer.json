@@ -1,6 +1,5 @@
 {
   "name": "prebuild-fixture",
-  "image": "node:22",
   "onCreateCommand": "npm ci && npm run build",
   "customizations": {
     "tumpel": {
