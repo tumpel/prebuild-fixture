@@ -4,5 +4,8 @@
   "private": true,
   "scripts": {
     "build": "mkdir -p build && node index.js"
+  },
+  "dependencies": {
+    "is-number": "7.0.0"
   }
 }

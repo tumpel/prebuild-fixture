@@ -1,4 +1,11 @@
 {
   "name": "prebuild-fixture",
-  "onCreateCommand": "npm run build"
+  "onCreateCommand": "npm ci && npm run build",
+  "customizations": {
+    "tumpel": {
+      "prebuild": {
+        "cacheKey": { "files": ["package-lock.json"] }
+      }
+    }
+  }
 }
